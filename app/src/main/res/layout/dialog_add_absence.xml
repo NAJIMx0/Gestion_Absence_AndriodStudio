@@ -21,8 +21,8 @@
         android:layout_marginTop="4dp"
         android:layout_marginBottom="16dp"
         android:padding="12dp"
-        android:textColor="#FF000000"
-        android:textColorHint="#FF000000"
+        android:textColor="#212121"
+        android:textColorHint="#212121"
         android:background="@android:drawable/edit_text"/>
 
     <TextView
